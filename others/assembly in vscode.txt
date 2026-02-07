@@ -1,0 +1,35 @@
+Dharmarajan10: how to do assembly code in visual code
+
+GitHub Copilot: To write and run assembly code in Visual Studio Code, follow these steps:
+
+1. **Install Visual Studio Code** (if not already installed).
+
+2. **Install an Assembly Language Extension**  
+   Search for and install an extension like **"MASM/TASM"**, **"x86 and x86_64 Assembly"**, or **"NASM"** from the Extensions Marketplace.
+
+3. **Install an Assembler**  
+   - For Windows, you can use [NASM](https://www.nasm.us/) or [MASM](https://docs.microsoft.com/en-us/cpp/assembler/masm/masm-for-x64-ml64-exe?view=msvc-170).
+   - Download and add the assembler to your system PATH.
+
+4. **Write Your Assembly Code**  
+   Create a new file with a `.asm` extension and write your assembly code.
+
+5. **Build and Run**  
+   - Open the terminal in VS Code (`Ctrl+``).
+   - Assemble your code, e.g.:
+     ```
+     nasm -f win32 myfile.asm -o myfile.obj
+     ```
+   - Link the object file (using a linker like `ld` or `link.exe`).
+   - Run the resulting executable.
+
+6. **(Optional) Configure Tasks**  
+   You can automate build steps by creating a `tasks.json` file in the `.vscode` folder.
+
+**Example NASM build command:**
+```
+nasm -f win32 hello.asm -o hello.obj
+gcc hello.obj -o hello.exe
+```
+
+Let me know if you need a sample assembly program or help setting up tasks!Let me know if you need a sample assembly program or help setting up tasks!

@@ -1,0 +1,17 @@
+Update-Help : Failed to update Help for the module(s) 'AppBackgroundTask, Appx, BitLocker, BitsTransfer, CimCmdlets,
+ConfigDefender, ConfigDefenderPerformance, Defender, DefenderPerformance, DeliveryOptimization,
+DirectAccessClientComponents, Dism, DnsClient, EventTracingManagement, HostNetworkingService, International, iSCSI,
+ISE, Kds, LanguagePackManagement, LAPS, Microsoft.PowerShell.Archive, Microsoft.PowerShell.Core,
+Microsoft.PowerShell.Diagnostics, Microsoft.PowerShell.Host, Microsoft.PowerShell.LocalAccounts,
+Microsoft.PowerShell.Management, Microsoft.PowerShell.ODataUtils, Microsoft.PowerShell.Operation.Validation,
+Microsoft.PowerShell.Security, Microsoft.PowerShell.Utility, Microsoft.ReFsDedup.Commands,
+Microsoft.Windows.Bcd.Cmdlets, Microsoft.WSMan.Management, MMAgent, MsDtc, NetAdapter, NetConnection,
+NetEventPacketCapture, NetLbfo, NetNat, NetQos, NetSecurity, NetSwitchTeam, NetTCPIP, NetworkConnectivityStatus,
+NetworkSwitchManager, NetworkTransition, OsConfiguration, PackageManagement, PcsvDevice, PersistentMemory, PKI,
+PnpDevice, PowerShellGet, PrintManagement, ProcessMitigations, Provisioning, PSDesiredStateConfiguration,
+PSDiagnostics, PSReadLine, PSScheduledJob, PSWorkflow, PSWorkflowUtility, ScheduledTasks, SecureBoot, SmbShare,
+SmbWitness, StartLayout, Storage, StorageBusCache, TLS, TroubleshootingPack, TrustedPlatformModule, VMDirectStorage,
+VpnClient, Wdac, Whea, WindowsDeveloperLicense, WindowsErrorReporting, WindowsSearch, WindowsUpdate, WinHttpProxy'
+with UI culture(s) {en-US} : Unable to connect to Help content. The server on which Help content is stored might not
+be available. Verify that the server is available, or wait until the server is back online, and then try the command
+again.

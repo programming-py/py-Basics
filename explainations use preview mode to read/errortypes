@@ -1,0 +1,55 @@
+Dharmarajan10: what are error types encountered in programming? explain them clearly with examples?
+
+GitHub Copilot: In programming, errors are issues that prevent code from running as expected. The main types of errors are:
+
+### 1. **Syntax Errors**
+These occur when the code violates the rules of the programming language.
+
+**Example (Python):**
+````python
+print("Hello World'   # Missing closing quote
+````
+
+### 2. **Runtime Errors**
+These happen while the program is running, often due to invalid operations.
+
+**Example (Python):**
+````python
+x = 10 / 0   # Division by zero
+````
+
+### 3. **Logical Errors**
+The code runs without crashing, but the output is incorrect due to a mistake in logic.
+
+**Example (Python):**
+````python
+def add(a, b):
+    return a - b   # Should be a + b
+````
+
+### 4. **Type Errors**
+These occur when an operation is applied to an object of an inappropriate type.
+
+**Example (Python):**
+````python
+x = "5" + 2   # Cannot add string and integer
+````
+
+### 5. **Name Errors**
+These happen when the code refers to a variable or function that hasn’t been defined.
+
+**Example (Python):**
+````python
+print(result)   # 'result' is not defined
+````
+
+### 6. **Index Errors**
+These occur when trying to access an invalid index in a list or array.
+
+**Example (Python):**
+````python
+lst = [1, 2, 3]
+print(lst[5])   # Index 5 does not exist
+````
+
+Each error type helps identify and fix problems in code. Proper error handling and debugging are essential for robust programs.
